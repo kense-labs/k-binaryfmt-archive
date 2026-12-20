@@ -1,7 +1,7 @@
 namespace binaryfmt_archive;
 
 import std;
-import .internal.core;
+import .internal.binaryfmt_archive_core;
 
 struct ArchiveInfo {
     ok:            bool = false,
@@ -18,7 +18,7 @@ fn archive_diagnostic(rc: i64) -> const u8[:] {
 
 // Compact ar after 8-byte magic: each member [size_u8, 0x60, 0x0a, payload(size), optional 1-byte pad if odd]
 fn list_members(b: const u8[:]) -> ArchiveInfo {
-    if !core::has_ar_magic(b) {
+    if !binaryfmt_archive_core::has_ar_magic(b) {
         return ArchiveInfo { ok: false, rc: 1, .. };
     }
     var pos: i64 = 8;
