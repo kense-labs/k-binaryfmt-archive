@@ -1,6 +1,6 @@
 # k-binaryfmt-archive
 
-K1175 · 对象库符号索引 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1175 · 对象库符号索引 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Unix ar 对象库成员遍历器，校验 !<arch>\n 魔数与成员偶数对齐填充规则，拒绝越界成员尺寸。
 
@@ -11,7 +11,7 @@ Unix ar 对象库成员遍历器，校验 !<arch>\n 魔数与成员偶数对齐�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import binaryfmt_archive;`：
 
 ```sh
-k add kense-labs/k-binaryfmt-archive --version "^0.1.0"
+k add kense-labs/k-binaryfmt-archive --version "^0.1.1"
 k lock
 k audit
 ```
